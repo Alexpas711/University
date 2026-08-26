@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "laba05oaep.vcxproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "..\\labaoaep05.03\\labaoaep05.03.vcxproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]

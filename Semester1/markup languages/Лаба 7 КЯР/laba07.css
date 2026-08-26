@@ -1,0 +1,28 @@
+img {
+ display: inline-block;
+ height: 100px;
+ width: 100px;
+ margin: 5%;
+}
+h2 {
+    text-align: center;
+    animation: anim12 5s linear infinite;
+}
+@keyframes anim12 {
+    0% {color: black;}
+    80% {color: rgba(0, 0, 0, 0);}
+    100% {color: black;}
+}
+.img1 {
+    transform: scale(0.5);
+    transform-origin: left;
+}
+.img2 {
+    transform: rotate(45deg);
+}
+.img3 {
+    transform: translate(50px);
+}
+.img4:hover {
+    transform: skew(-20deg);
+}

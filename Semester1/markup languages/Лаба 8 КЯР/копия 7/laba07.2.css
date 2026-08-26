@@ -1,0 +1,34 @@
+input {
+    margin-right: 4%;
+}
+h2 {
+    text-align: center;
+}
+.input1:hover {
+    background-color: black;
+    color: black;
+    border: black;
+}
+.input2:hover {
+    border: 2px solid red;
+    outline: 2px solid yellow;
+    background-color: white;
+}
+.input3:hover {
+    background-color: white;
+    border-top: 2px solid green;
+    border-bottom: 2px solid green;
+    border-left: none;
+    border-right: none;
+}
+.input4:hover {
+    background-color: white;
+    border-top: none;
+    border-bottom: none;
+    border-left: 2px solid blue;
+    border-right: 2px solid blue;
+}
+.input5:hover {
+    background-image: radial-gradient(yellow, purple, cyan);
+    border: none;
+}

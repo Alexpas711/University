@@ -1,0 +1,111 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "labaoaip10.1", "labaoaip10.1.vcxproj", "{EE4C9AAF-4FF3-4F84-852D-BCE06AA0E649}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "labaoaip10.2", "..\labaoaip10.2\labaoaip10.2.vcxproj", "{5B85080A-F30E-4ED7-8A30-9A195C57DBDA}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "labaoaip10.3", "..\labaoaip10.3\labaoaip10.3.vcxproj", "{62402881-8E49-4195-86BA-1CDB58875B96}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "labaoaip10.4", "..\labaoaip10.4\labaoaip10.4.vcxproj", "{87D7B7F9-EE8E-43DF-AB4F-F58AC07C5C4A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "labaoaip10.5", "..\labaoaip10.5\labaoaip10.5.vcxproj", "{9B9B8E94-B666-4EBE-AE44-BAD1B323AD42}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "labaoaip10.52", "..\labaoaip10.52\labaoaip10.52.vcxproj", "{550B775B-98B8-4B41-9A3D-F1326369B699}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "labaoaip.dop1", "..\labaoaip.dop1\labaoaip.dop1.vcxproj", "{B19C5BD0-E0A3-4D97-A880-583E48DC0524}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "labaoaip.dop2", "..\labaoaip.dop2\labaoaip.dop2.vcxproj", "{4011DDA2-C17E-4875-8249-6C59D02EF909}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "labaoaip.dop3", "..\labaoaip.dop3\labaoaip.dop3.vcxproj", "{7860D2FF-36FF-4784-983E-FE261A836024}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EE4C9AAF-4FF3-4F84-852D-BCE06AA0E649}.Debug|x64.ActiveCfg = Debug|x64
+		{EE4C9AAF-4FF3-4F84-852D-BCE06AA0E649}.Debug|x64.Build.0 = Debug|x64
+		{EE4C9AAF-4FF3-4F84-852D-BCE06AA0E649}.Debug|x86.ActiveCfg = Debug|Win32
+		{EE4C9AAF-4FF3-4F84-852D-BCE06AA0E649}.Debug|x86.Build.0 = Debug|Win32
+		{EE4C9AAF-4FF3-4F84-852D-BCE06AA0E649}.Release|x64.ActiveCfg = Release|x64
+		{EE4C9AAF-4FF3-4F84-852D-BCE06AA0E649}.Release|x64.Build.0 = Release|x64
+		{EE4C9AAF-4FF3-4F84-852D-BCE06AA0E649}.Release|x86.ActiveCfg = Release|Win32
+		{EE4C9AAF-4FF3-4F84-852D-BCE06AA0E649}.Release|x86.Build.0 = Release|Win32
+		{5B85080A-F30E-4ED7-8A30-9A195C57DBDA}.Debug|x64.ActiveCfg = Debug|x64
+		{5B85080A-F30E-4ED7-8A30-9A195C57DBDA}.Debug|x64.Build.0 = Debug|x64
+		{5B85080A-F30E-4ED7-8A30-9A195C57DBDA}.Debug|x86.ActiveCfg = Debug|Win32
+		{5B85080A-F30E-4ED7-8A30-9A195C57DBDA}.Debug|x86.Build.0 = Debug|Win32
+		{5B85080A-F30E-4ED7-8A30-9A195C57DBDA}.Release|x64.ActiveCfg = Release|x64
+		{5B85080A-F30E-4ED7-8A30-9A195C57DBDA}.Release|x64.Build.0 = Release|x64
+		{5B85080A-F30E-4ED7-8A30-9A195C57DBDA}.Release|x86.ActiveCfg = Release|Win32
+		{5B85080A-F30E-4ED7-8A30-9A195C57DBDA}.Release|x86.Build.0 = Release|Win32
+		{62402881-8E49-4195-86BA-1CDB58875B96}.Debug|x64.ActiveCfg = Debug|x64
+		{62402881-8E49-4195-86BA-1CDB58875B96}.Debug|x64.Build.0 = Debug|x64
+		{62402881-8E49-4195-86BA-1CDB58875B96}.Debug|x86.ActiveCfg = Debug|Win32
+		{62402881-8E49-4195-86BA-1CDB58875B96}.Debug|x86.Build.0 = Debug|Win32
+		{62402881-8E49-4195-86BA-1CDB58875B96}.Release|x64.ActiveCfg = Release|x64
+		{62402881-8E49-4195-86BA-1CDB58875B96}.Release|x64.Build.0 = Release|x64
+		{62402881-8E49-4195-86BA-1CDB58875B96}.Release|x86.ActiveCfg = Release|Win32
+		{62402881-8E49-4195-86BA-1CDB58875B96}.Release|x86.Build.0 = Release|Win32
+		{87D7B7F9-EE8E-43DF-AB4F-F58AC07C5C4A}.Debug|x64.ActiveCfg = Debug|x64
+		{87D7B7F9-EE8E-43DF-AB4F-F58AC07C5C4A}.Debug|x64.Build.0 = Debug|x64
+		{87D7B7F9-EE8E-43DF-AB4F-F58AC07C5C4A}.Debug|x86.ActiveCfg = Debug|Win32
+		{87D7B7F9-EE8E-43DF-AB4F-F58AC07C5C4A}.Debug|x86.Build.0 = Debug|Win32
+		{87D7B7F9-EE8E-43DF-AB4F-F58AC07C5C4A}.Release|x64.ActiveCfg = Release|x64
+		{87D7B7F9-EE8E-43DF-AB4F-F58AC07C5C4A}.Release|x64.Build.0 = Release|x64
+		{87D7B7F9-EE8E-43DF-AB4F-F58AC07C5C4A}.Release|x86.ActiveCfg = Release|Win32
+		{87D7B7F9-EE8E-43DF-AB4F-F58AC07C5C4A}.Release|x86.Build.0 = Release|Win32
+		{9B9B8E94-B666-4EBE-AE44-BAD1B323AD42}.Debug|x64.ActiveCfg = Debug|x64
+		{9B9B8E94-B666-4EBE-AE44-BAD1B323AD42}.Debug|x64.Build.0 = Debug|x64
+		{9B9B8E94-B666-4EBE-AE44-BAD1B323AD42}.Debug|x86.ActiveCfg = Debug|Win32
+		{9B9B8E94-B666-4EBE-AE44-BAD1B323AD42}.Debug|x86.Build.0 = Debug|Win32
+		{9B9B8E94-B666-4EBE-AE44-BAD1B323AD42}.Release|x64.ActiveCfg = Release|x64
+		{9B9B8E94-B666-4EBE-AE44-BAD1B323AD42}.Release|x64.Build.0 = Release|x64
+		{9B9B8E94-B666-4EBE-AE44-BAD1B323AD42}.Release|x86.ActiveCfg = Release|Win32
+		{9B9B8E94-B666-4EBE-AE44-BAD1B323AD42}.Release|x86.Build.0 = Release|Win32
+		{550B775B-98B8-4B41-9A3D-F1326369B699}.Debug|x64.ActiveCfg = Debug|x64
+		{550B775B-98B8-4B41-9A3D-F1326369B699}.Debug|x64.Build.0 = Debug|x64
+		{550B775B-98B8-4B41-9A3D-F1326369B699}.Debug|x86.ActiveCfg = Debug|Win32
+		{550B775B-98B8-4B41-9A3D-F1326369B699}.Debug|x86.Build.0 = Debug|Win32
+		{550B775B-98B8-4B41-9A3D-F1326369B699}.Release|x64.ActiveCfg = Release|x64
+		{550B775B-98B8-4B41-9A3D-F1326369B699}.Release|x64.Build.0 = Release|x64
+		{550B775B-98B8-4B41-9A3D-F1326369B699}.Release|x86.ActiveCfg = Release|Win32
+		{550B775B-98B8-4B41-9A3D-F1326369B699}.Release|x86.Build.0 = Release|Win32
+		{B19C5BD0-E0A3-4D97-A880-583E48DC0524}.Debug|x64.ActiveCfg = Debug|x64
+		{B19C5BD0-E0A3-4D97-A880-583E48DC0524}.Debug|x64.Build.0 = Debug|x64
+		{B19C5BD0-E0A3-4D97-A880-583E48DC0524}.Debug|x86.ActiveCfg = Debug|Win32
+		{B19C5BD0-E0A3-4D97-A880-583E48DC0524}.Debug|x86.Build.0 = Debug|Win32
+		{B19C5BD0-E0A3-4D97-A880-583E48DC0524}.Release|x64.ActiveCfg = Release|x64
+		{B19C5BD0-E0A3-4D97-A880-583E48DC0524}.Release|x64.Build.0 = Release|x64
+		{B19C5BD0-E0A3-4D97-A880-583E48DC0524}.Release|x86.ActiveCfg = Release|Win32
+		{B19C5BD0-E0A3-4D97-A880-583E48DC0524}.Release|x86.Build.0 = Release|Win32
+		{4011DDA2-C17E-4875-8249-6C59D02EF909}.Debug|x64.ActiveCfg = Debug|x64
+		{4011DDA2-C17E-4875-8249-6C59D02EF909}.Debug|x64.Build.0 = Debug|x64
+		{4011DDA2-C17E-4875-8249-6C59D02EF909}.Debug|x86.ActiveCfg = Debug|Win32
+		{4011DDA2-C17E-4875-8249-6C59D02EF909}.Debug|x86.Build.0 = Debug|Win32
+		{4011DDA2-C17E-4875-8249-6C59D02EF909}.Release|x64.ActiveCfg = Release|x64
+		{4011DDA2-C17E-4875-8249-6C59D02EF909}.Release|x64.Build.0 = Release|x64
+		{4011DDA2-C17E-4875-8249-6C59D02EF909}.Release|x86.ActiveCfg = Release|Win32
+		{4011DDA2-C17E-4875-8249-6C59D02EF909}.Release|x86.Build.0 = Release|Win32
+		{7860D2FF-36FF-4784-983E-FE261A836024}.Debug|x64.ActiveCfg = Debug|x64
+		{7860D2FF-36FF-4784-983E-FE261A836024}.Debug|x64.Build.0 = Debug|x64
+		{7860D2FF-36FF-4784-983E-FE261A836024}.Debug|x86.ActiveCfg = Debug|Win32
+		{7860D2FF-36FF-4784-983E-FE261A836024}.Debug|x86.Build.0 = Debug|Win32
+		{7860D2FF-36FF-4784-983E-FE261A836024}.Release|x64.ActiveCfg = Release|x64
+		{7860D2FF-36FF-4784-983E-FE261A836024}.Release|x64.Build.0 = Release|x64
+		{7860D2FF-36FF-4784-983E-FE261A836024}.Release|x86.ActiveCfg = Release|Win32
+		{7860D2FF-36FF-4784-983E-FE261A836024}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {38E7D0BE-206A-4BD5-93F3-D216FF74E044}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,30 @@
+
+table {
+border-collapse: collapse;
+text-align: center;
+}
+td:empty {
+    border: none;
+    visibility: hidden;
+}
+table td {
+  border: 1px solid black;
+  box-sizing: border-box;
+  width: 40px;
+  height: 40px;
+}
+tr:nth-child(2n+3) td:nth-child(2n+3) {
+    background-color: black;
+}
+tr:nth-child(2n+2) td:nth-child(2n+2) {
+    background-color: black;
+}
+tr:nth-child(9n+1) td:nth-child(n) {
+    background-color: rgb(192, 192, 192);
+    height: 20px;
+}
+tr:nth-child(n) td:nth-child(9n+1) {
+    background-color: rgb(192, 192, 192);
+    width: 20px;
+}
+

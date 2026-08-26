@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация постоянного клиента</title>
+    <style>
+body {
+    font-size: 16pt;
+}     
+label {  
+display: inline-block; 
+vertical-align: top;  
+width: 170px;
+text-align: left; 
+margin-right: 15px; 
+  margin-top: 7px;
+    margin-bottom: 7px;
+    margin-left: 20px;
+} 
+input {
+    margin-top: 7px;
+    margin-bottom: 7px;
+    border-radius: 8px;
+}
+
+legend {
+    text-align: center;
+}   
+    </style>
+</head>
+<body>
+    <form>
+        <legend>Регистрация постоянного клиента</legend>
+        <label for="fn">Фамилия:</label>
+        <input type="text" id="fn" name="fn"><br>
+        <label for="n">Имя:</label>
+        <input type="text" id="n" name="n"><br>
+        <label for="ffn">Отчество:</label>
+        <input type="text" id="ffn" name="ffn"><br>
+        <label>Откуда узнали о нас?</label>
+        <input type="checkbox" name="source" value="Instagram">Instagram
+        <input type="checkbox" name="source" value="Facebook">Facebook
+        <input type="checkbox" name="source" value="VK">VK<br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"><br>  
+        <label for="list">Факультет</label>
+        <input type="text" id="list" name="list" list="number" placeholder="Выберите вариант"><br>
+        <datalist id="number">
+<option>ФИТ</option>
+<option>ХТиТ</option>
+<option>ЛИД</option>
+<option>ЛХФ</option>
+        </datalist>
+        <label for="list">Курс</label>
+        <input type="text" id="list1" name="list" list="number1" placeholder="Выберите вариант"><br>
+        <datalist id="number1">
+<option>1 курс</option>
+<option>2 курс</option>
+<option>3 курс</option>
+<option>4 курс</option>
+        </datalist>
+        <label for="list">Группа</label>
+        <input type="text" id="list2" name="list" list="number2" placeholder="Выберите вариант"><br>
+        <datalist id="number2">
+<option>6</option>
+<option>7</option>
+<option>8</option>
+        </datalist>
+        <input type="button" value="Отправить" id="button" onclick="formka()">
+    </form>
+    <footer id="output"></footer>
+    <script>
+        function formka() {
+            var fn = document.getElementById("fn").value;
+            var n = document.getElementById("n").value;
+            var ffn = document.getElementById("ffn").value;
+            var sources = document.querySelectorAll('input[name="source"]:checked');
+            var sourceText = [];
+            sources.forEach(function(item) {
+                sourceText.push(item.value);
+            });
+            var email = document.getElementById("email").value;
+            var list = document.getElementById("list").value;
+            var list1 = document.getElementById("list1").value;
+            var list2 = document.getElementById("list2").value;
+            var output = "Фамилия: " + fn + " Имя: " + n + " Отчество: " + ffn + " Узнал(а) " + sourceText.join(", ") + " Почта: " + email + " Факультет: " + list + " Курс: " + list1 + " Группа: " + list2;
+        document.getElementById("output").innerText = output;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "HelloWorld\\HelloWorld.vcxproj",
+        "Action": "StartWithoutDebugging"
+      },
+      {
+        "Path": "Lab_02\\Lab_02.vcxproj",
+        "Action": "StartWithoutDebugging"
+      }
+    ]
+  }
+]

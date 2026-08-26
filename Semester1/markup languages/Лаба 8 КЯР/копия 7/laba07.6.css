@@ -1,0 +1,53 @@
+img {
+ display:block;
+ height: 100px;
+ width: 100px;
+ margin-top: 60px;
+ position: relative;
+}
+h2 {
+    text-align: center;
+}
+.img1 {
+    animation: anim1 5s linear infinite;
+}
+.img2 {
+    animation: anim2 5s linear infinite;
+}
+.img3 {
+    animation: anim3 5s linear infinite;
+}
+.img4 {
+    animation: anim4 5s linear infinite;
+}
+.img5 {
+    animation: anim5 5s linear infinite;
+    margin-left: 100px;
+    margin-bottom: 100px;
+}
+@keyframes anim1 {
+    0% {transform: translateX(0px);}
+    100% {transform: translateX(200px);}
+}
+@keyframes anim2 {
+    0% {transform: translateX(0px);
+       border-radius: 0px;}
+    100% {transform:translateX(400px);
+         border-radius: 50px;}
+}
+@keyframes anim3 {
+    0% {left: -100px;}
+    100% {left: 100%;}
+}
+@keyframes anim4 {
+    0% {transform: translateY(0px);}
+    100% {transform: translateY(50px);}
+}
+@keyframes anim5 {
+    0% {left: 0px; top: 0px;}
+    25% {left: 100px; top: 0px;}
+    50% {left: 100px; top: 100px;}
+    75% {left: 0px; top: 100px;}
+    100% {left: 0px; top: 0px;}
+}
+

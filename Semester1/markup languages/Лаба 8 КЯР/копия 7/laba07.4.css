@@ -1,0 +1,47 @@
+img {
+ display: inline-block;
+ height: 100px;
+ width: 100px;
+ margin-top: 100px;
+ position: absolute;
+}
+h2 {
+    text-align: center;
+}
+.img1 {
+animation-name: anim1;
+animation: anim1 6s linear infinite;
+}
+.img2 {
+animation-name: anim2;
+animation: anim2 6s linear infinite;
+}
+.img3 {
+animation-name: anim3;
+animation: anim3 6s linear infinite;
+}
+.img4 {
+animation-name: anim4; 
+animation: anim4 6s linear infinite;
+}
+@keyframes anim1 { 
+0% { left: 0; top: 0; transform:perspective(100px) rotateY(20deg); } 
+50% { left: 0; top: 0; transform:perspective(100px) rotateY(0deg); } 
+100% { left: 0; top: 0; } 
+} 
+@keyframes anim2 { 
+0% { left: 20px; top: 0; transform:perspective(100px) rotateY(20deg); } 
+50% { left: 20px; top: 0; transform:perspective(100px) rotateY(0deg); } 
+100% { left: 100px; top: 0; filter: blur(10px); } 
+} 
+@keyframes anim3 { 
+0% { left: 40px; top: 0; transform:perspective(100px) rotateY(20deg); } 
+50% { left: 40px; top: 0; transform:perspective(100px) rotateY(0deg); } 
+100% { left: 200px; top: 0;filter: grayscale(1); } 
+}
+@keyframes anim4 { 
+0% { left: 60px; top: 0; transform:perspective(100px) rotateY(20deg); } 
+50% { left: 60px; top: 0; transform:perspective(100px) rotateY(0deg); } 
+100% { left: 300px; top: 0;filter: invert(1); } 
+}
+
