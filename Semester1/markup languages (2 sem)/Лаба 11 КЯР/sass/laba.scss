@@ -1,0 +1,108 @@
+@import url(laba11.scss);
+@mixin border{
+    border:$border-color;
+    border-radius:$border-radius;
+    background-color:$bg-color;
+}
+.h1, .h3, .h2, .form, .text2, .podval, .verh {
+    @include border;
+}
+.log {
+    img{
+        width: 75px;
+    }
+}
+
+.verh {
+  padding: 10px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 25% 75%;
+}
+
+%shablon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1%;
+}
+
+.log
+{
+    @extend %shablon;
+}
+
+.spisok{
+    @extend %shablon;
+}
+
+@mixin form111{
+    font-family:'Times New Roman', Times, serif;
+    margin-top: 15px; 
+    width: 400px;
+    font-size: 1.2em;
+}
+form {
+    @include form111;
+}
+%shablonform{
+    display: inline-block; 
+    vertical-align: top;  
+    width: 170px;
+    text-align: left; 
+    margin-right: 15px; 
+    margin-top: 7px;
+    margin-bottom: 7px;
+    margin-left: 20px;
+}
+label{
+    @extend %shablonform;
+}
+
+
+
+@function text-size-after-heading($heading-size) {
+  @return $heading-size * 0.6rem;
+}
+
+.h1 h2, .h2 h2, .h3 h2 {
+  font-size: 2rem;
+}
+
+.t1, .t2 {
+  font-size: text-size-after-heading(2);
+}
+
+@function margin($number) {
+  @if $number % 2 == 0 {
+    @return 30px;   
+  } @else {
+    @return 15px;   
+  }
+}
+
+@function color($number) {
+  @if $number % 2 == 0 {
+    @return gray;   
+  } @else {
+    @return black;  
+  }
+}
+
+
+.spisok a { 
+    color: inherit; 
+}
+
+.s1:nth-child(odd) {
+  margin: margin(1);   
+  color: color(1);     
+}
+
+.s1:nth-child(even) {
+  margin: margin(2);   
+  color: color(2);     
+}
+
+
+  

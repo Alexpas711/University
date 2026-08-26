@@ -1,0 +1,27 @@
+img {
+ display: inline-block;
+ height: 100px;
+ width: 100px;
+ margin: 5%;
+}
+h2 {
+    text-align: center;
+    animation: anim12 5s linear infinite;
+}
+@keyframes anim12 {
+    0% {color: black;}
+    80% {color: rgba(0, 0, 0, 0);}
+    100% {color: black;}
+}
+.img1 {
+transform:perspective(200px) rotateX(45deg);
+}
+.img2 {
+transform:perspective(100px) rotateY(45deg);
+}
+.img3 {
+transform:perspective(100px) rotateX(45deg);
+}
+.img4 {
+transform:perspective(100px) rotateY(-45deg);
+}

@@ -1,0 +1,16 @@
+h2 {
+    text-align: center;
+}
+p {
+    height: 300px;
+    width: 300px;
+    border: 1px solid black;
+    text-align: center;
+    font-size: 11pt;
+    overflow: hidden;
+    color: blue;
+    transition: color 5s linear 0.5s;
+}
+p:hover {
+    color: red;
+}

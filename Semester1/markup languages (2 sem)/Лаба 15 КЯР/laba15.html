@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Фотогалерея</title>
+    <style>
+        body {
+            margin: 10px;
+            padding: 20px;
+        }
+
+        .ng {
+            max-width: 1000px;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .mng {
+            border-radius: 8px;
+            width: 300px;
+            margin: 10px;
+        }
+
+        .mng img {
+            width: 100%;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+<h1>Фотогалерея</h1>
+<div class="ng">
+    <div class="mng" id="block1">
+        <img id="img1" src="64d34c9a7ea11392ea48316d62db0e89.jpg" alt="Фото 1">
+        <div id="div1" style="display:none;">
+            NEW YEAR НОВЫЙ ГОД NEW YEAR НОВЫЙ ГОД NEW YEAR НОВЫЙ ГОД NEW YEAR НОВЫЙ ГОД NEW YEAR НОВЫЙ ГОД NEW YEAR НОВЫЙ ГОД
+        </div>
+    </div>
+    <div class="mng" id="block2">
+        <img id="img2" src="64d34c9a7ea11392ea48316d62db0e89.jpg" alt="Фото 2">
+    </div>
+    <div class="mng" id="block3">
+        <img id="img3" src="64d34c9a7ea11392ea48316d62db0e89.jpg" alt="Фото 3">
+    </div>
+</div>
+
+<script>
+const img1 = document.getElementById("img1");
+const div1 = document.getElementById("div1");
+const block1 = document.getElementById("block1");
+
+block1.addEventListener("mouseover", () => {
+    img1.style.display = "none";
+    div1.style.display = "block";
+});
+
+block1.addEventListener("mouseout", () => {
+    img1.style.display = "block";
+    div1.style.display = "none";
+});
+
+
+
+const img2 = document.getElementById("img2");
+
+img2.addEventListener("click", () => {
+    if (img2.style.border) {
+        img2.style.border = "";
+    } else {
+        img2.style.border = "10px solid red";
+    }
+});
+
+
+const img3 = document.getElementById("img3");
+const originalSrc = img3.src;
+const newSrc = "TrDjiTND6RA.jpg"; 
+img3.addEventListener("mouseover", () => {
+    img3.src = newSrc;
+});
+
+img3.addEventListener("mouseout", () => {
+    img3.src = originalSrc;
+});
+
+</script>
+</body>
+</html>

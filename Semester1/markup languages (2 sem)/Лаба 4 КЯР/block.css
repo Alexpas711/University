@@ -1,0 +1,55 @@
+.p1 {
+    border-style: solid;
+    border-left-color: brown;
+    border-bottom-color:yellow;
+    border-right-color: rgb(0, 0, 155);
+    border-top-color:orange;
+}
+.p2 {
+    border-left-style: solid;
+    border-right-style: solid;
+    border-left-color:#007BA7;
+    border-right-color:#007BA7;
+}
+.p3 {
+    border-top-style: solid;
+    border-top-color: rgb(229, 43, 80);
+    border-left-style: dashed;
+    border-right-style: dashed;
+    border-bottom-style: dashed;
+    border-left-color: rgb(0, 255, 255);
+    border-right-color: rgb(0, 255, 255);
+    border-bottom-color: rgb(0, 255, 255);
+}
+.p4 {
+    border-width: 1px;
+    border-color: orange;
+    border-style: dotted;
+}
+.p5 {
+    border-top:2px solid blue;
+    border-bottom:2px solid blue;
+    border-left: dashed rgb(145, 45, 48);
+    border-right: dashed rgb(145, 45, 48);
+}
+.p6 {
+    border-style: double;
+    border-color: #B3446C;
+}
+.p7 {
+    border-top:1px dashed #808000;
+    border-bottom:3px solid #FF7518;
+}
+.p8 {
+    border-left: double #CC7722;
+    border-bottom: double #CC7722;
+}
+.p9 {
+    border-right: groove #B5A642;
+    border-top: groove #B5A642;
+}
+.p10 {
+    border-left:5px dotted rgb(0, 40, 0);
+    border-right:5px dotted rgb(0, 40, 0);
+    border-bottom:5px dotted rgb(0, 40, 0);
+}

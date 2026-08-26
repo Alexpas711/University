@@ -1,0 +1,47 @@
+$font-body: Arial, Helvetica, sans-serif;
+$font-size-body: 16pt;
+$color-body: blue;
+p {
+  font-family: $font-body;
+  font-size: $font-size-body;
+  color: $color-body;
+}
+$font-headings: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+$font-serif: 'Times New Roman', Times, serif;
+$color-heading: purple;
+$color-ul1: red;
+$color-ul2: yellow;
+$color-ul3: green;
+$color-table: darkgreen;
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-headings;
+  font-style: italic;
+  color: $color-heading;
+}
+ol {
+  font-size: 24pt;
+  .ul1 {
+    color: $color-ul1;
+    font-family: $font-serif;
+    font-size: 18pt;
+    list-style-type: disc;
+  }
+  .ul2 {
+    color: $color-ul2;
+    font-family: $font-serif;
+    font-size: 20pt;
+    list-style-type: square;
+  }
+  .ul3 {
+    color: $color-ul3;
+    font-family: $font-serif;
+    font-size: 22pt;
+    list-style-type: circle;
+  }
+}
+table {
+  font-size: 18pt;
+  td {
+    color: $color-table;
+  }
+}

@@ -1,0 +1,36 @@
+img {
+ display: inline-block;
+ height: 100px;
+ width: 100px;
+ margin-top: 100px;
+ position: absolute;
+ outline: 2px groove green;
+visibility: hidden;
+}
+h2 {
+    text-align: center;
+}
+.img1 {
+animation: anim 5s linear infinite;
+animation-delay: 0s;
+}
+.img2 {
+animation: anim 5s linear infinite;
+animation-delay: 1s;
+}
+.img3 {
+animation: anim 5s linear infinite;
+animation-delay: 2s;
+}
+.img4 {
+animation: anim 5s linear infinite;
+animation-delay: 3s;
+}
+.img5 {
+animation: anim 5s linear infinite;
+animation-delay: 4s;
+}
+@keyframes anim {
+    0% {visibility: visible;}
+    20% {visibility: hidden;}
+}

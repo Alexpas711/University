@@ -1,0 +1,32 @@
+h1, h2, h3, h4, h5, h6{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-style: italic;
+    color:purple;
+}
+.ul1 {
+    color: red;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 18pt;
+    list-style-type: disc;
+}
+.ul2 {
+    font-family: 'Times New Roman', Times, serif;
+    color: yellow;
+    font-size: 20pt;
+    list-style-type: square;
+}
+.ul3 {
+    font-family: 'Times New Roman', Times, serif;
+    color:green;
+    font-size: 22pt;
+    list-style-type: circle;
+}
+ol {
+    font-size: 24pt;
+}
+table td {
+    color:darkgreen;    
+}
+table {
+    font-size: 18pt;
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="laba12.1.css"?>
+<catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="laba12.3.xsd">
+
+  <hhh>Shop-Belarus</hhh>
+
+  <productik>
+    <pro>Пельмени «Домашние» — Мираторг</pro>
+    <text>Состав: свинина, говядина...</text>
+    <bun>10$</bun>
+  </productik>
+
+  <productik>
+    <pro>Пельмени «Классические» — Останкино</pro>
+    <text>Состав: говядина, свинина...</text>
+    <bun>100$</bun>
+  </productik>
+
+  <productik>
+    <pro>Пельмени «Сибирская коллекция Selective» с телятиной</pro>
+    <text>Состав: телятина, свинина...</text>
+    <bun>10000%</bun>
+  </productik>
+
+  <productik>
+    <pro>Пельмени BuyBant «Калмыцкие»</pro>
+    <text>Состав: говядина, свинина...</text>
+    <bun>1%</bun>
+  </productik>
+
+  <productik>
+    <pro>Пельмени «Император»</pro>
+    <text>Состав: говядина, свинина...</text>
+    <bun>1000$</bun>
+  </productik>
+
+</catalog>

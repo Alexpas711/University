@@ -1,0 +1,33 @@
+table {
+    border-spacing: 0px;
+empty-cells: hide;
+}
+tr>th:nth-child(n+1){
+  background-color: darkblue;
+}
+tr > td:nth-child(2) {
+background-color: #00BFFF;
+}
+th, td{
+ border-style: groove;
+    border-color: black;
+    color: white;
+    text-align: center;
+}
+tr > td:nth-child(3) {
+background-color: purple;
+}
+tr > td:nth-child(4) {
+background-color: green;
+}
+tr > td:nth-child(1) {
+background-color: white;
+color: black;
+font-weight: bolder;
+}
+.th1 {
+  width: 50px;
+}
+.th2 {
+  width: 65px;
+}

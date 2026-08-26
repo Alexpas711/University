@@ -1,0 +1,11 @@
+.env
+.vs/
+*.ipch
+*.exe
+*.obj
+*.pdb
+*.a
+*.o
+x64/
+Debug/
+Release/

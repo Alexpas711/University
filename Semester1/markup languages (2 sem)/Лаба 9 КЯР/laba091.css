@@ -1,0 +1,21 @@
+.grid {
+    display: grid;
+    grid-template-columns: 10% 40% 40%;
+    grid-template-rows: 99%;
+    column-gap: 2%;
+}
+div {
+    text-align: justify;
+}
+.div1 {
+    writing-mode: vertical-lr;
+    text-orientation: upright;
+    display: flex;
+    align-items: center;     
+    justify-content: center;
+}
+.grid > div {
+    border: 1px solid black;
+    height: 210px;
+    align-self: center;
+}
