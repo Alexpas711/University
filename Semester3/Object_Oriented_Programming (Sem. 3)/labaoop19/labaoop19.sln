@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "labaoop19", "labaoop19\labaoop19.csproj", "{FED44ADC-2788-49E3-99E4-E3AF6D3D6FF2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "labaoop19.2", "labaoop19.2\labaoop19.2.csproj", "{A9C41F81-DA10-4E1B-9B5F-80312B1143CB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FED44ADC-2788-49E3-99E4-E3AF6D3D6FF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FED44ADC-2788-49E3-99E4-E3AF6D3D6FF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FED44ADC-2788-49E3-99E4-E3AF6D3D6FF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FED44ADC-2788-49E3-99E4-E3AF6D3D6FF2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A9C41F81-DA10-4E1B-9B5F-80312B1143CB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A9C41F81-DA10-4E1B-9B5F-80312B1143CB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A9C41F81-DA10-4E1B-9B5F-80312B1143CB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A9C41F81-DA10-4E1B-9B5F-80312B1143CB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4ABFC716-1F91-488B-B9E2-3727075E8752}
+	EndGlobalSection
+EndGlobal

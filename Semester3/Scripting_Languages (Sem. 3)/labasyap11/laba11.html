@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="laba11.css">
+    <title>SoundNest</title>
+</head>
+<body>
+    <header>
+        <h1>SoundNest</h1>
+    </header>
+    <main>
+        <section id="search-or-filter">
+            <input type="search" id="search" placeholder="Поиск">
+            <select id="genre-filter">
+                <option value="">Все жанры</option>
+                <option value="Pop">Pop</option>
+                <option value="Rock">Rock</option>
+                <option value="Jazz">Jazz</option>
+            </select>
+            <select id="sort-filter">
+                <option value="">Без сортировки</option>
+                <option value="name">По названию</option>
+                <option value="duration">По продолжительности</option>
+            </select>
+            <label>
+                <input type="checkbox" id="favorites-only">
+                Только избранное
+            </label>
+        </section>
+        <section id="catalog">
+            <h2>Каталог (<span id="catalog-count">0</span>)</h2>
+            <div id="catalog-list"></div>
+        </section>
+        <section id="playlist-management">
+            <h2>Управление плейлистами</h2>
+            <label for="playlist-select">Активный плейлист:</label>
+            <select id="playlist-select"></select>
+            <form id="playlist-form">
+                <h3>Создать плейлист</h3>
+                <label for="playlist-name">Название:</label>
+                <input type="text" id="playlist-name" name="title" minlength="2" maxlength="40" required>
+                <br><br>
+                <label for="playlist-description">Описание:</label>
+                <textarea id="playlist-description" name="description"></textarea>
+                <br><br>
+                <label for="playlist-access">Тип доступа:</label>
+                <select id="playlist-access" name="access">
+                    <option value="private">Личный</option>
+                    <option value="public">Публичный</option>
+                </select>
+                <br><br>
+                <button type="submit">Создать плейлист</button>
+            </form>
+            <p id="playlist-error"></p>
+            <h3>Переименование плейлиста</h3>
+            <input type="text" id="rename-title" placeholder="Новое название">
+            <button type="button" id="rename-playlist"> Переименовать </button>
+            <button type="button" id="delete-playlist"> Удалить плейлист </button>
+        </section>
+        <section id="playlist">
+            <h2 id="playlist-title">Мой плейлист</h2>
+            <p id="playlist-info"></p>
+            <p>
+                Композиций: <span id="playlist-count">0</span>,
+                общая продолжительность: <span id="playlist-total">0:00</span>
+            </p>
+            <ul id="playlist-list"></ul>
+        </section>
+    </main>
+    <footer id="player">
+        <p id="player-now">Ничего не играет</p>
+        <button type="button" id="btn-prev">Назад</button>
+        <button type="button" id="btn-play">Воспроизвести</button>
+        <button type="button" id="btn-next">Вперёд</button>
+        <label>Громкость <input type="range" id="volume" min="0" max="100" value="50"></label>
+        <span id="volume-value">50</span>
+    </footer>
+
+    <script src="laba11.js" defer></script>
+</body>
+</html>

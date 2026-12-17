@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SoundNest</title>
+</head>
+<body>
+
+    <header>
+        <h1>SoundNest</h1>
+    </header>
+    <main>
+        <section id="search-or-filter">
+            <input type="search" id="search" placeholder="Поиск">
+            <select id="genre-filter">
+                <option value="">Все жанры</option>
+                <option value="Pop">Pop</option>
+                <option value="Rock">Rock</option>
+                <option value="Jazz">Jazz</option>
+            </select>
+        </section>
+        <section id="catalog">
+            <h2>Каталог (<span id="catalog-count">0</span>)</h2>
+            <div id="catalog-list"></div>
+        </section>
+        <section id="playlist">
+            <h2>Мой плейлист</h2>
+            <p>
+                Композиций: <span id="playlist-count">0</span>,
+                общая продолжительность: <span id="playlist-total">0:00</span>
+            </p>
+            <ul id="playlist-list"></ul>
+        </section>
+    </main>
+    <footer id="player">
+        <p id="player-now">Ничего не играет</p>
+        <button type="button" id="btn-prev">Назад</button>
+        <button type="button" id="btn-play">Воспроизвести</button>
+        <button type="button" id="btn-next">Вперёд</button>
+        <label>Громкость <input type="range" id="volume" min="0" max="100" value="50"></label>
+    </footer>
+
+    <script src="laba09.js" defer></script>
+</body>
+</html>

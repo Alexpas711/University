@@ -1,0 +1,51 @@
+body {
+        background: rgb(224, 224, 224);
+        color: rgb(70, 133, 185);
+        font-family: system-ui, sans-serif;
+        font-weight: 600;
+        margin: 20px;
+    }
+
+    main {
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h1, h2, h3 {
+        font-weight: 700;
+    }
+
+    section, #player {
+        background: rgb(245, 245, 245);
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 8px;
+    }
+
+    .track-card {
+        background: rgb(235, 245, 255);
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 6px;
+    }
+
+    button {
+        background: rgb(167, 186, 211);
+        color: rgb(26, 26, 134);
+        border: none;
+        padding: 8px 12px;
+        border-radius: 5px;
+        font: inherit;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: rgb(137, 207, 234);
+    }
+
+    input, select {
+        padding: 8px;
+        border: 1px solid rgb(193, 191, 191);
+        border-radius: 5px;
+        font: inherit;
+    }

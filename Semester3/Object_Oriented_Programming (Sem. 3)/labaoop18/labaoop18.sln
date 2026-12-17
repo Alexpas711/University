@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "labaoop18", "labaoop18\labaoop18.csproj", "{581828DD-2FDA-4609-9DBC-9A6BAE88B026}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{581828DD-2FDA-4609-9DBC-9A6BAE88B026}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{581828DD-2FDA-4609-9DBC-9A6BAE88B026}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{581828DD-2FDA-4609-9DBC-9A6BAE88B026}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{581828DD-2FDA-4609-9DBC-9A6BAE88B026}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B54BB78B-795C-44CB-AB49-42AFB6FE5AF6}
+	EndGlobalSection
+EndGlobal
